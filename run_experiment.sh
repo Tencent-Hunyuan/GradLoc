@@ -9,7 +9,7 @@ VAL_FILE_DIR="/your_path/data/testset.parquet"
 MODEL_PATH="/your_path/checkpoints/Qwen3-4B-Instruct-2507"
 CKPTS_DIR="/your_path/spike_detection/$project_name/$exp_name"
 
-python3 -m GradLoc.verl.trainer.main_ppo \
+python3 -m verl.trainer.main_ppo \
     algorithm.adv_estimator=grpo \
     data.train_files=${TRAIN_FILE_DIR} \
     data.val_files=${VAL_FILE_DIR} \
